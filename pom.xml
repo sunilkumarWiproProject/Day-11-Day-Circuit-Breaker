@@ -9,9 +9,9 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.codewithme.www</groupId>
-	<artifactId>StudentService</artifactId>
+	<artifactId>CourseService</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>StudentService</name>
+	<name>CourseService</name>
 	<description>Demo project for SpringBoot</description>
 	<url/>
 	<licenses>
@@ -44,21 +44,6 @@
 		<dependency>
 			<groupId>org.springframework.cloud</groupId>
 			<artifactId>spring-cloud-starter-netflix-eureka-client</artifactId>
-		</dependency>
-
-		<!-- Exercise 1: Resilience4J for Spring Boot 4 + AOP + Actuator -->
-		<dependency>
-			<groupId>io.github.resilience4j</groupId>
-			<artifactId>resilience4j-spring-boot4</artifactId>
-			<version>2.4.0</version>
-		</dependency>
-		<dependency>
-			<groupId>org.springframework.boot</groupId>
-			<artifactId>spring-boot-starter-aspectj</artifactId>
-		</dependency>
-		<dependency>
-			<groupId>org.springframework.boot</groupId>
-			<artifactId>spring-boot-starter-actuator</artifactId>
 		</dependency>
 
 		<dependency>
